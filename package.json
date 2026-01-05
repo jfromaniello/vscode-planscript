@@ -3,7 +3,7 @@
   "displayName": "PlanScript",
   "description": "Syntax highlighting and language support for PlanScript floor plan DSL",
   "version": "0.1.0",
-  "publisher": "TODO_YOUR_PUBLISHER_NAME",
+  "publisher": "jfromaniello",
   "repository": {
     "type": "git",
     "url": "https://github.com/jfromaniello/vscode-planscript"

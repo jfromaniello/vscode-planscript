@@ -52,11 +52,46 @@ plan "My House" {
 3. Search for "PlanScript"
 4. Click Install
 
-### From VSIX file
+### From GitHub
 
 ```bash
+# Clone the repo
+git clone https://github.com/jfromaniello/vscode-planscript
+cd vscode-planscript
+
+# Install dependencies and compile
+npm install
+npm run compile
+
+# Option 1: Install directly to VS Code
+code --install-extension .
+
+# Option 2: Package as VSIX and install
+npm run package
 code --install-extension vscode-planscript-0.1.0.vsix
 ```
+
+### Manual Installation (development)
+
+1. Clone the repo to your VS Code extensions folder:
+   ```bash
+   # macOS/Linux
+   cd ~/.vscode/extensions
+   git clone https://github.com/jfromaniello/vscode-planscript
+
+   # Windows
+   cd %USERPROFILE%\.vscode\extensions
+   git clone https://github.com/jfromaniello/vscode-planscript
+   ```
+
+2. Install and build:
+   ```bash
+   cd vscode-planscript
+   npm install
+   npm run compile
+   ```
+
+3. Restart VS Code
 
 ## Related
 
